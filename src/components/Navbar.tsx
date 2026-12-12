@@ -9,7 +9,6 @@ const SECTION_IDS = [
   "stack",
   "projects",
   "publications",
-  "speaking",
   "experience",
 ] as const;
 
@@ -18,7 +17,6 @@ const navLinks: { label: string; href: string; external?: boolean }[] = [
   { label: "Stack", href: "#stack" },
   { label: "Projects", href: "#projects" },
   { label: "Publications", href: "#publications" },
-  { label: "Speaking", href: "#speaking" },
   { label: "Experience", href: "#experience" },
   { label: "Resume", href: "/chhavinayyar_resume.pdf", external: true },
 ];

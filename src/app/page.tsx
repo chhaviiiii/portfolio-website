@@ -7,7 +7,6 @@ import StackSection from "@/components/StackSection";
 import ProjectsSection from "@/components/ProjectsSection";
 import PublicationsSection from "@/components/PublicationsSection";
 import ExperienceSection from "@/components/ExperienceSection";
-import SpeakingSection from "@/components/SpeakingSection";
 import Footer from "@/components/Footer";
 import CDPlayer from "@/components/CDPlayer";
 
@@ -169,7 +168,6 @@ export default function Home() {
         <StackSection />
         <ProjectsSection />
         <PublicationsSection />
-        <SpeakingSection />
         <ExperienceSection />
       </main>
       <Footer />

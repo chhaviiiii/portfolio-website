@@ -82,7 +82,7 @@ const experiences = [
   {
     category: "work",
     role: "Web Designer",
-    company: "UBC Michael Smith Laboratories",
+    company: "Michael Smith Laboratories",
     date: "July 2025 to Apr 2026",
     detail:
       "Graduate program site for Biochemistry and Molecular Biology / mass spectrometry training: user-focused IA, ongoing content and accessibility improvements.",

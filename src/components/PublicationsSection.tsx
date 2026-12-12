@@ -16,6 +16,7 @@ type Publication = {
   authors: string;
   note?: string;
   journal: string;
+  presented?: { event: string; url: string; talk: string };
   abstract: string;
   doi: string;
   doiLabel: string;
@@ -32,6 +33,11 @@ const publications: Publication[] = [
       "Chhavi Nayyar, Hong Hao Xu, Daniel Hilbers, Jonathan Avery, Srinivas Raman, Alan T Bates, Cristina Conati, Ahmad Fayaz-Bakhsh, John-Jose Nunez",
     note: "Nayyar and Xu (co-first authors)",
     journal: "Implementation Science Communications (2026)",
+    presented: {
+      event: "CAN-CWiC West 2026",
+      url: "https://cscan-infocan.ca/women-in-computing-west/",
+      talk: "Who gets a say in the AI that treats you?",
+    },
     abstract:
       "Workshop at the 2024 BC Cancer Summit (Vancouver): 48 participants produced 265 statements on AI in cancer care. Concept mapping identified two clusters (challenges and safeguards versus clinical benefits and efficiency), with higher importance and feasibility for the latter, offering a stakeholder-informed framework for implementation sequencing.",
     doi: "https://doi.org/10.1186/s43058-026-01075-x",
@@ -84,6 +90,21 @@ export default function PublicationsSection() {
               <p className="mt-2 text-sm italic text-text-muted">
                 {publication.journal}
               </p>
+
+              {publication.presented && (
+                <p className="mt-4 text-sm font-medium text-text">
+                  I presented this research at{" "}
+                  <a
+                    href={publication.presented.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-accent underline-offset-4 hover:underline"
+                  >
+                    {publication.presented.event}
+                  </a>
+                  : &ldquo;{publication.presented.talk}&rdquo;
+                </p>
+              )}
 
               <p className="mt-8 text-base leading-[1.75] text-text-muted sm:text-lg">
                 {publication.abstract}

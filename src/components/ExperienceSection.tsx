@@ -12,6 +12,14 @@ const fadeUp = {
 
 const experiences = [
   {
+    role: "Student Leader",
+    company: "Salesforce",
+    date: "Dec 2026 to Present",
+    current: true,
+    detail:
+      "Selected for the Salesforce Student Leader program, building hands-on Salesforce and AI skills and a student community at UBC. Working with campus clubs and student organizations to introduce peers to Salesforce and organize hands-on learning sessions.",
+  },
+  {
     role: "Z Student Ambassador",
     company: "IBM",
     date: "Oct 2026 to Present",

@@ -43,8 +43,8 @@ export default function Image() {
         >
           Fullstack · UX · ML
         </div>
-        <div style={{ fontSize: 28, color: "#4a4a4a", maxWidth: 720, lineHeight: 1.4 }}>
-          Portfolio of work, research, and experience
+        <div style={{ fontSize: 28, color: "#4a4a4a", maxWidth: 780, lineHeight: 1.4 }}>
+          AI/XAI at BC Cancer · Mastercard Decision Intelligence · WebAbility UI
         </div>
         <div
           style={{

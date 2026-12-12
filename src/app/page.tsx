@@ -33,7 +33,7 @@ export default function Home() {
                 transition={{ ...heroEnter.transition, delay: 0 }}
                 className="text-xs font-medium uppercase tracking-[0.28em] text-text-muted sm:text-sm"
               >
-                Fullstack Developer · UX Designer · ML Engineer
+                AI / XAI · Fullstack · UX
               </motion.p>
               <motion.h1
                 id="hero-heading"
@@ -49,12 +49,22 @@ export default function Home() {
               <motion.p
                 {...heroEnter}
                 transition={{ ...heroEnter.transition, delay: 0.25 }}
-                className="mx-auto mt-6 max-w-lg text-base leading-relaxed text-text-muted sm:mt-8 sm:text-lg"
+                className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-text-muted sm:mt-8 sm:text-lg"
               >
-                I work across design, engineering, and machine learning to build
-                accessible interfaces and research tooling. Fourth-year at UBC in
-                Computer Science, Biology, and Cognitive Systems, graduating May
-                2027, currently an AI/XAI developer at BC Cancer.
+                Fourth-year at UBC in Computer Science, Biology, and Cognitive
+                Systems (May 2027). I build accessible interfaces and research
+                tooling — currently an AI/XAI developer at BC Cancer on the Cancer
+                Care Navigation Assistant, previously Decision Intelligence at
+                Mastercard, and UI for{" "}
+                <a
+                  href="https://webability.io"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-accent underline-offset-4 hover:underline"
+                >
+                  WebAbility
+                </a>
+                .
               </motion.p>
               <motion.div
                 {...heroEnter}
@@ -110,21 +120,24 @@ export default function Home() {
               </h2>
               <div className="mt-8 space-y-6 text-base leading-[1.75] text-text-muted sm:text-lg">
                 <p>
-                  I work across the stack and the design process: from IA and
-                  prototypes in Figma to production TypeScript, Node services, and
-                  data-heavy Python tooling. I care about WCAG-minded defaults,
-                  readable code, and systems that still make sense six months later.
+                  I sit between design and systems: Figma and WCAG-minded UI on one
+                  side; TypeScript, Node, AWS, and Python/ML tooling on the other. I
+                  want software that is usable on day one and still readable six months
+                  later.
                 </p>
                 <p>
-                  Right now that means explainable AI for BC Cancer&apos;s Cancer Care
-                  Navigation Assistant: software and methods that make clinical model
-                  decisions easier to interpret. Before that, the work included
-                  course-automation platforms, open-source concept-mapping software
-                  for health research, client sites in Next.js and Framer, and ML
-                  engineering around qualitative and eye-tracking datasets.
+                  At BC Cancer I work on the Cancer Care Navigation Assistant and
+                  explainable-AI methods over a large curated resource base. At
+                  Mastercard I shipped Decision Intelligence work on fraud and
+                  transaction pipelines. At WebAbility — my brother&apos;s accessibility
+                  company — I helped shape the product UI for scan, auto-fix, and
+                  human review flows.
                 </p>
                 <p>
-                  Co-first author on my first peer-reviewed publication (2026), in{" "}
+                  Earlier threads include course-automation platforms, open-source
+                  concept-mapping software for health research, and ML on qualitative
+                  and eye-tracking datasets. Co-first author on my first peer-reviewed
+                  publication (2026), in{" "}
                   <em>Implementation Science Communications</em> &mdash; see{" "}
                   <a
                     href="#publications"
@@ -144,8 +157,8 @@ export default function Home() {
               className="relative aspect-[4/5] w-full max-w-md justify-self-center border border-rule bg-card md:max-w-none md:justify-self-end"
             >
               <Image
-                src="/about.png"
-                alt="Portrait of Chhavi Nayyar in professional attire"
+                src="/about.jpg"
+                alt="Chhavi Nayyar presenting at CAN-CWiC West 2026"
                 fill
                 className="object-cover object-center"
                 sizes="(max-width:768px) 100vw, 40vw"

@@ -59,9 +59,9 @@ const projects = [
   {
     title: "CourseInsights",
     summary:
-      "Automates course survey data into PDF reports and an instructor dashboard, cutting manual processing by about 70%.",
-    tools: ["Python", "Flask", "Pandas"],
-    link: "https://cpp.fly.dev",
+      "Docker app that turns Qualtrics course-evaluation exports into PDF reports by instructor or section. It runs on your own computer, so survey data never leaves it, and it cuts manual processing by about 70%.",
+    tools: ["Python", "Flask", "Pandas", "Docker"],
+    link: "https://github.com/chhaviiiii/CPP",
     image: "/work/courseinsights.png",
     imageAlt:
       "CourseInsights upload screen for a Qualtrics CSV, with instructor and course-section report options",

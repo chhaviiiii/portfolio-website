@@ -40,6 +40,7 @@ const categories = [
     items: [
       { name: "Git", icon: "/git.svg" },
       { name: "GitHub", icon: "/github.svg" },
+      { name: "Docker", icon: "/docker.svg" },
       { name: "VS Code", icon: "/vscode.svg" },
       { name: "Linux", icon: "/linux.svg" },
       { name: "Bash", icon: "/bash.svg" },

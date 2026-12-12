@@ -29,6 +29,7 @@ const categories = [
     items: [
       { name: "Node.js", icon: "/node.svg" },
       { name: "Python", icon: "/python.svg" },
+      { name: "Java", icon: "/java.svg" },
       { name: "MongoDB", icon: "/mongo.svg" },
       { name: "MySQL", icon: "/sql.svg" },
       { name: "C++", icon: "/c++.svg" },
@@ -41,6 +42,8 @@ const categories = [
       { name: "Git", icon: "/git.svg" },
       { name: "GitHub", icon: "/github.svg" },
       { name: "Docker", icon: "/docker.svg" },
+      { name: "AWS", icon: "/aws.svg" },
+      { name: "Terraform", icon: "/terraform.svg" },
       { name: "VS Code", icon: "/vscode.svg" },
       { name: "Linux", icon: "/linux.svg" },
       { name: "Bash", icon: "/bash.svg" },

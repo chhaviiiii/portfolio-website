@@ -33,7 +33,7 @@ export default function Home() {
                 transition={{ ...heroEnter.transition, delay: 0 }}
                 className="text-xs font-medium uppercase tracking-[0.28em] text-text-muted sm:text-sm"
               >
-                AI / XAI · Fullstack · UX
+                AI / XAI · Fullstack · ML Engineer
               </motion.p>
               <motion.h1
                 id="hero-heading"
@@ -52,8 +52,7 @@ export default function Home() {
                 className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-text-muted sm:mt-8 sm:text-lg"
               >
                 Fourth-year at UBC in Computer Science, Biology, and Cognitive
-                Systems (May 2027). I build accessible interfaces and research
-                tooling — currently an AI/XAI developer at BC Cancer on the Cancer
+                Systems (May 2027). I build accessible interfaces and research tooling. Currently an AI/XAI developer at BC Cancer on the Cancer
                 Care Navigation Assistant, previously Decision Intelligence at
                 Mastercard, and UI for{" "}
                 <a
@@ -129,8 +128,7 @@ export default function Home() {
                   At BC Cancer I work on the Cancer Care Navigation Assistant and
                   explainable-AI methods over a large curated resource base. At
                   Mastercard I shipped Decision Intelligence work on fraud and
-                  transaction pipelines. At WebAbility — my brother&apos;s accessibility
-                  company — I helped shape the product UI for scan, auto-fix, and
+                  transaction pipelines. At WebAbility, I helped shape the product UI for scan, auto-fix, and
                   human review flows.
                 </p>
                 <p>
@@ -138,14 +136,14 @@ export default function Home() {
                   concept-mapping software for health research, and ML on qualitative
                   and eye-tracking datasets. Co-first author on my first peer-reviewed
                   publication (2026), in{" "}
-                  <em>Implementation Science Communications</em> &mdash; see{" "}
+                  <em>Implementation Science Communications</em> (see{" "}
                   <a
                     href="#publications"
                     className="text-accent underline-offset-4 hover:underline"
                   >
                     Publications
                   </a>
-                  .
+                  ).
                 </p>
               </div>
             </motion.div>
@@ -157,7 +155,7 @@ export default function Home() {
               className="relative aspect-[4/5] w-full max-w-md justify-self-center border border-rule bg-card md:max-w-none md:justify-self-end"
             >
               <Image
-                src="/about.jpg"
+                src="/about-talk.jpg"
                 alt="Chhavi Nayyar presenting at CAN-CWiC West 2026"
                 fill
                 className="object-cover object-center"

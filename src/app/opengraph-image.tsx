@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Chhavi Nayyar — portfolio";
+export const alt = "Chhavi Nayyar portfolio";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -41,7 +41,7 @@ export default function Image() {
             marginBottom: 20,
           }}
         >
-          Fullstack · UX · ML
+          Fullstack · ML Engineer
         </div>
         <div style={{ fontSize: 28, color: "#4a4a4a", maxWidth: 780, lineHeight: 1.4 }}>
           AI/XAI at BC Cancer · Mastercard Decision Intelligence · WebAbility UI
